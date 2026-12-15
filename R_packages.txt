@@ -1,0 +1,18 @@
+R version 4.6.1 (2026-06-24 ucrt), Windows
+
+dplyr 1.2.1
+etm 1.1.2
+forestploter 1.2.0
+ggplot2 4.0.3
+gtsummary 2.6.1
+haven 2.5.5
+knitr 1.52
+lme4 2.1.0
+metafor 5.2.1
+mice 3.19.0
+openxlsx 4.2.9
+patchwork 1.3.2
+ragg 1.5.2
+scales 1.4.0
+survival 3.8.12
+(base packages: grid, parallel, splines, stats, utils, grDevices)
