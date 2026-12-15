@@ -81,7 +81,7 @@ pB <- ggplot() +
                      sec.axis = sec_axis(~ . / wscale, name = "Weight (distribution of infection day)")) +
   annotate("text", x = 1.5, y = max(dfB$los) * 1.2, hjust = 0, vjust = 1, size = 2.4, family = "helvetica",
            lineheight = 1,
-           label = ld(sprintf("Excess ICU stay: %.1f days per infected patient (95%% CI %.1f to %.1f)\nunadjusted; %.1f days among survivors, %.1f among patients who died",
+           label = ld(sprintf("Excess ICU stay: %.1f days per infected patient (95%% CI %.1f to %.1f)\nunadjusted; %.1f days in stays ending in discharge alive,\n%.1f in stays ending in death",
                               pt[1], ci[1, 1], ci[2, 1], pt[2], pt[3]))) +
   labs(x = "Days since ICU admission (s)", y = "Expected length of ICU stay (days)") +
   theme_classic(base_size = 10, base_family = "helvetica") +
